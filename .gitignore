@@ -1,0 +1,21 @@
+
+# credentials & tokens
+credentials.json
+token.pickle
+
+# database
+events.db
+
+# data dumps / emails
+data/
+models/                    # optional – you may want the trained model, but often it's regenerated
+*.csv
+
+# virtual environment
+venv/
+__pycache__/
+
+# OS files
+*.log
+*.db
+*.sqlite3
