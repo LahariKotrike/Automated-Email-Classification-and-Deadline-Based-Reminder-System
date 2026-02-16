@@ -5,6 +5,7 @@ token.pickle
 
 # database
 events.db
+check_db.py
 
 # data dumps / emails
 data/
